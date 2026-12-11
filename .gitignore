@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.idea/
+.vscode/
+checkpoints/
+data/
+logs/
+results/
+runs/
+*.pt
+*.pth
+*.ckpt
